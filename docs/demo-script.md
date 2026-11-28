@@ -71,7 +71,7 @@ Screen: `/bill/`, **New Bill**.
 
 1. (2:00) DevTools, Network, **Offline** (or airplane mode on a phone). The **Offline** status appears.
 2. (2:05) Reload `/bill/`. The app and the receipt from segment 4 are still there.
-3. (2:10) Tap a Sample chip, for example **Sample: Ramesh ka bill banao, dedh kilo cheeni aur ek litre tel**, and say "Sample". It parses offline: Sugar 1.5 kg ₹72.00, Fortune Sunflower Oil 1 litre ₹145.00, total ₹217.00. You don't need to finalize it.
+3. (2:10) Go to the Bill home screen and tap **New Bill**. Below the mic, under the label **Sample**, tap the chip **Ramesh ka bill banao, dedh kilo cheeni aur ek litre tel** and say "Sample". It parses offline: Sugar 1.5 kg ₹72.00, Fortune Sunflower Oil 1 litre ₹145.00, total ₹217.00. You don't need to finalize it.
 4. Narrate: "Everything is saved on the device first. Cloud sync to Appwrite is opt-in and off by default."
 
 Do not show sync going to Synced. The home screen honestly reads "N not synced (cloud sync is off)".

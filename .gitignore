@@ -8,6 +8,7 @@ build/
 coverage/
 *.tsbuildinfo
 .vite/
+.husky
 
 # Secrets and local environment (never commit)
 .env
